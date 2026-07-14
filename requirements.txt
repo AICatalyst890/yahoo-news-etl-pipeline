@@ -1,4 +1,6 @@
-requests==2.32.5
-beautifulsoup4==4.13.5
-pandas==2.3.3
-mysql-connector-python==9.7.0
+requests
+beautifulsoup4
+lxml
+pandas
+mysql-connector-python
+python-dotenv
